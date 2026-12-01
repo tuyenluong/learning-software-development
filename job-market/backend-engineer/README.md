@@ -4,6 +4,7 @@ Weekly Backend Engineer job market reports (Go · Java Spring Boot · Quarkus ·
 
 Newest first:
 
+- [backend-job-market-2026-12-01.md](backend-job-market-2026-12-01.md): weekly report, 1 Dec 2026 (compared against 24 Nov; Spring Boot 4.2 and Quarkus 4.0 releases)
 - [backend-job-market-2026-11-24.md](backend-job-market-2026-11-24.md): weekly report, 24 Nov 2026 (compared against 13 Nov; first hiring-company type split)
 - [backend-job-market-2026-11-13.md](backend-job-market-2026-11-13.md): weekly report, 13 Nov 2026 (compared against 6 Nov)
 - [backend-job-market-2026-11-06.md](backend-job-market-2026-11-06.md): weekly report, 6 Nov 2026 (compared against the 30 Oct baseline)
