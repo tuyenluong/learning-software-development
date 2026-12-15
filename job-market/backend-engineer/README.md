@@ -4,6 +4,7 @@ Weekly Backend Engineer job market reports (Go · Java Spring Boot · Quarkus ·
 
 Newest first:
 
+- [backend-job-market-2026-12-15.md](backend-job-market-2026-12-15.md): weekly report, 15 Dec 2026 (compared against 8 Dec; Skillenai share changes withdrawn, Kafka in the junior backend top skills for the first time, pay stated in more postings)
 - [backend-job-market-2026-12-08.md](backend-job-market-2026-12-08.md): weekly report, 8 Dec 2026 (compared against 1 Dec; Kafka well ahead of RabbitMQ in fresh postings, reconciliation wording, KIP-1396)
 - [backend-job-market-2026-12-01.md](backend-job-market-2026-12-01.md): weekly report, 1 Dec 2026 (compared against 24 Nov; Spring Boot 4.2 and Quarkus 4.0 releases)
 - [backend-job-market-2026-11-24.md](backend-job-market-2026-11-24.md): weekly report, 24 Nov 2026 (compared against 13 Nov; first hiring-company type split)

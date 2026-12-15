@@ -34,6 +34,7 @@ Legend: 🎥 = anonystick video note (Vietnamese, timestamped) · 📘 = permane
 | 7g | [[Backward-compatible event changes during rolling and canary deploys]] | 📘 (new, 2026-11-24) | schema compatibility types, upgrade order, transitive checks, expand-then-contract, poison messages after a deploy |
 | 7h | [[When the dead-letter publish fails - recovery failures and maxRecoveryFailures]] | 📘 (new, 2026-12-01) | recoverer failures, BackOff reset, `resetStateOnRecoveryFailure`, Spring for Apache Kafka 4.2 `maxRecoveryFailures`, blocking vs skipping, DLT send results |
 | 7i | [[read_committed and the last stable offset - how open transactions hold consumers back]] | 📘 (new, 2026-12-08) | `isolation.level`, last stable offset, records held behind open transactions, `transaction.timeout.ms` and the broker cap, KIP-1396 (read_committed by default in Kafka 5.0, proposed) |
+| 7j | [[Timeouts and unknown outcomes - idempotency keys, status checks and duplicate callbacks]] | 📘 (new, 2026-12-15) | timeout as an unknown outcome, Stripe and Adyen idempotency keys (lifetimes, saved responses, concurrent duplicates), duplicate and out-of-order webhooks, `ON CONFLICT DO NOTHING` dedupe, payment-attempt state machine |
 | 8 | [[aJ5kLfn8AtI]]: Kafka share groups ("queues for Kafka") | 🎥 | queue semantics on Kafka; **GA since 4.2** |
 
 ## Gap coverage
@@ -43,6 +44,7 @@ Legend: 🎥 = anonystick video note (Vietnamese, timestamped) · 📘 = permane
 - Event changes while old and new versions coexist (rolling/canary deploys) → **7g (docs)**, added 2026-11-24 after a backend posting named backward-compatible changes during canary releases as a requirement.
 - Dead-letter publish failures (blocked partitions vs skipped records) → **7h (docs)**, added 2026-12-01 after Spring for Apache Kafka 4.2 added `maxRecoveryFailures` and senior backend postings asked for error handling, retries and delivery semantics.
 - Transactional consumers held at the last stable offset → **7i (docs)**, added 2026-12-08 after KIP-1396 proposed `read_committed` as the consumer default and backend postings asked for idempotent transaction processing and reconciliation on Kafka.
+- Calls to third parties that time out, and duplicate callbacks → **7j (docs)**, added 2026-12-15 after backend postings asked for handling timeouts, retries and duplicate requests to third-party services, and for idempotency and retry mechanisms in payment systems.
 - Isolation-level anomalies table → **4a (channel, MySQL only)** plus **4b (docs, MySQL vs Postgres)**.
 - Saga part 1 (2TBqQBEI56A) and Stripe idempotency (A9gqa8q-l1w) → **6a, 7a**, plus 7b because A9gqa8q-l1w only sets up the problem.
 
